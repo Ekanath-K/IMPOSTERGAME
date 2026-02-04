@@ -1,0 +1,55 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Imposter Game</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>Imposter Game</h1>
+      <div id="controls">
+        <input id="nameInput" placeholder="Choose your name" />
+        <button id="setNameBtn">Set Name</button>
+        <button id="startBtn">Start Game</button>
+        <button id="revealBtn">Reveal</button>
+      </div>
+    </header>
+
+    <main>
+      <section id="left">
+        <div id="gameInfo">
+          <div>Topic: <span id="topic">—</span></div>
+          <div>Your role: <span id="role">—</span></div>
+          <div id="wordLine">Word: <span id="word">—</span></div>
+        </div>
+
+        <div id="submitBox">
+          <input id="submitInput" placeholder="Submit one word" />
+          <button id="submitBtn">Submit</button>
+        </div>
+
+        <div id="chat">
+          <div id="chatWindow"></div>
+          <input id="chatInput" placeholder="Say something..." />
+          <button id="chatBtn">Send</button>
+        </div>
+      </section>
+
+      <aside id="right">
+        <h3>Players</h3>
+        <ul id="playersList"></ul>
+
+        <h3>Submissions</h3>
+        <ul id="subsList"></ul>
+
+        <div id="systemMessages"></div>
+      </aside>
+    </main>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/client.js"></script>
+</body>
+</html>
